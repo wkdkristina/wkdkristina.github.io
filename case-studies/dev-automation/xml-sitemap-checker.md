@@ -15,9 +15,6 @@ title: XML Sitemap Checker
     <h1 style="font-size: 2.25rem; color: #0F172A; margin-top: 5px; margin-bottom: 15px; font-weight: 700;">
       Automated XML Sitemap &amp; Redirect Auditor
     </h1>
-    <p style="color: #475569; font-size: 1.1rem; line-height: 1.6; margin: 0;">
-      A lightweight Python workflow that recursively parses XML sitemaps and sitemap index files, checks live HTTP status codes and redirect chains concurrently, and exports a spreadsheet-ready CSV for crawl hygiene and post-migration QA.
-    </p>
   </header>
 
   <section style="margin-bottom: 35px;">

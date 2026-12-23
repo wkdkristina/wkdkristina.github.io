@@ -100,6 +100,6 @@ def fetch_sitemap_urls(sitemap_url, seen=None):
 {% endhighlight %}
 
 <h2>Dev & Automation Case Studies</h2>
-<p><a href="case-studies/dev-automation/xml-sitemap-checker.html">XML Sitemap Checker</a></p>
-<p><a href="case-studies/data-analytics/attribution.html">Multi-touch Attribution Modeling</a></p>
-<p><a href="case-studies/data-analytics/decay-dashboard.html">SQL Powered Content Decay Dashboard</a></p>
+<p><a href="case-studies/dev-automation/xml-sitemap-checker.html">Automated XML Sitemap Checker</a></p>
+<p><a href="case-studies/dev-automation/bulk-301-redirect.html">Bulk 301 Redirect Map Validator</a></p>
+<p><a href="case-studies/dev-automation/auto-sc-decay-flagger.md">Automated Search Console Decay & Anomaly Flagger</a></p>
