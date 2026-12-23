@@ -4,7 +4,7 @@ title: SOP-SEO-AI-001 Programmatic Validation Script
 ---
 
 <style>
-  /* Force the Jekyll Liquid block to render with a true code-editor aesthetic */
+  
   .highlight, pre {
     background-color: #0F172A !important; /* Slate Dark */
     color: #F8FAFC !important;            /* Off-White Text */
@@ -16,7 +16,7 @@ title: SOP-SEO-AI-001 Programmatic Validation Script
     line-height: 1.5;
     box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
   }
-  /* Ensure structural comments stand out nicely */
+  
   .highlight .c, .highlight .c1 {
     color: #64748B !important; /* Muted slate comment color */
     font-style: italic;
