@@ -98,3 +98,8 @@ def fetch_sitemap_urls(sitemap_url, seen=None):
     locs = root.findall(".//sm:url/sm:loc", ns) if ns else root.findall(".//url/loc")
     return [loc.text.strip() for loc in locs if loc.text]
 {% endhighlight %}
+
+<h2>Dev & Automation Case Studies</h2>
+<p><a href="case-studies/data-analytics/leak-detection.html">The Leak Detection</a></p>
+<p><a href="case-studies/data-analytics/attribution.html">Multi-touch Attribution Modeling</a></p>
+<p><a href="case-studies/data-analytics/decay-dashboard.html">SQL Powered Content Decay Dashboard</a></p>
