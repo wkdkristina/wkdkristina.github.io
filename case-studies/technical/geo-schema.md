@@ -3,9 +3,21 @@ layout: default
 title: Case Study - GEO & Schema
 ---
 
-# Case Study: GEO & Schema
+<div style="margin-bottom: 30px;">
+  <a href="/technical.html" style="text-decoration: none; color: #2563EB; font-weight: 500; display: inline-flex; align-items: center; gap: 5px;">
+    ← Back to Technical
+  </a>
+</div>
+
+<header style="border-bottom: 1px solid #E2E8F0; padding-bottom: 25px; margin-bottom: 35px;">
+  <span style="color: #64748B; font-family: monospace; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">Technical SEO // Case Study</span>
+  <h1 style="font-size: 2.25rem; color: #0F172A; margin-top: 5px; margin-bottom: 10px; font-weight: 700;">
+    GEO &amp; Schema
+  </h1>
+</header>
+
 ## The Challenge
-A B2B SaaS provider wanted to move beyond tradition blue ink rankings and secure “primary answer” status within AI-driven search environments (Google SGE, Gemini, and ChatGPT). The existing site lacked a machinereadable data layer, making it difficult for LLMs to accurately cite the brand’s specific services and expertise.
+A B2B SaaS provider wanted to move beyond traditional blue ink rankings and secure “primary answer” status within AI-driven search environments (Google SGE, Gemini, and ChatGPT). The existing site lacked a machine-readable data layer, making it difficult for LLMs to accurately cite the brand’s specific services and expertise.
 
 ## The Zero Waste Solution
 1. **Entity Relationship Mapping:** Conducted a gap analysis between site entities and the Google Knowledge Graph to identify missing semantic connections.
@@ -56,7 +68,7 @@ I engineered a nested "Graph" script that explicitly connected the B2B Service t
 * **Hybrid Microdata Strategy**
 To support legacy environment constraints, I deployed a secondary layer of inline Microdata, ensuring that critical data points like ```aggregateRating``` were surfaced even if the main script was deferred.
 
-```
+{% highlight json %}
 <div itemscope itemtype="https://schema.org/Service">
   <meta itemprop="serviceType" content="Inventory Management SaaS" />
   
@@ -70,7 +82,7 @@ To support legacy environment constraints, I deployed a secondary layer of inlin
     <link itemprop="availability" href="https://schema.org/InStock" />
   </div>
 </div>
-```
+{% endhighlight %}
 
 * **Visual Prominence Validation**
 By securing rich snippets through schema nesting, I transformed standard blue-link search results into high-visibility modules, increasing the site's "Real Estate" on the SERP without requiring new content.
