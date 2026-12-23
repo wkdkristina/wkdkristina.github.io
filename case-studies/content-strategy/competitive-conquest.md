@@ -2,7 +2,18 @@
 layout: default
 title: Case Study - The Competitive Conquest
 ---
-# Case Study: The Competitive Conquest
+<div style="margin-bottom: 30px;">
+  <a href="/content-strategy.html" style="text-decoration: none; color: #2563EB; font-weight: 500; display: inline-flex; align-items: center; gap: 5px;">
+    ← Back to Strategy
+  </a>
+</div>
+
+<header style="border-bottom: 1px solid #E2E8F0; padding-bottom: 25px; margin-bottom: 35px;">
+  <span style="color: #64748B; font-family: monospace; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">Content Strategy // Case Study</span>
+  <h1 style="font-size: 2.25rem; color: #0F172A; margin-top: 5px; margin-bottom: 10px; font-weight: 700;">
+    The Competitive Conquest
+  </h1>
+</header>
 ## The Challenge
 A legacy brand was losing market share to “Cloud Native” competitors who were winning the educational search space. The brand had the authority but lacked the topical depth.
 
