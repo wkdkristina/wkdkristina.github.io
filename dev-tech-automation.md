@@ -11,7 +11,7 @@ title: Dev/Technical Automation
 
   <div style="flex: 1; min-width: 300px; text-align: center;">
     <div style="background-color: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
-      <img src="/assets/images/dev-automation-placeholder.webp" 
+      <img src="/assets/images/py-automation.webp" 
            alt="Technical Automation Workflow Visualization" 
            style="width: 100%; height: auto; display: block; margin: 0 auto;">
     </div>
@@ -38,7 +38,7 @@ title: Dev/Technical Automation
 <h2>Automation Deep-Dives</h2>
 
 <p><b>Automated Technical Auditing</b></p>
-<p>Enterprise crawlers are great, but sometimes you don't need to spin up a heavy desktop crawl just to answer one urgent question. I build targeted Python utilities—like recursive XML sitemap checkers and bulk meta tag auditors—that run in minutes, catch broken links or redirect chains early, and drop clean, spreadsheet-ready CSVs straight into the team's workflow.</p>
+<p>Enterprise crawlers are great, but sometimes you don't need to spin up a heavy desktop crawl just to answer one urgent question. I build targeted Python utilities; like recursive XML sitemap checkers and bulk meta tag auditors—that run in minutes, catch broken links or redirect chains early, and drop clean, spreadsheet-ready CSVs straight into the team's workflow.</p>
 
 <p><b>Repeatable Data Pipelines</b></p>
 <p>Manual copy-pasting between Search Console, analytics exports, and spreadsheets is where errors creep in. I automate data ingestion and transformation using Python and API connectors so reporting stays consistent, timestamped, and ready for visualization without weekly manual cleanup.</p>
@@ -49,9 +49,28 @@ title: Dev/Technical Automation
 <h3 style="margin-top: 40px;">Automation in Action</h3>
 <p>Lightweight, readable code built to solve everyday technical SEO headaches—no bloated frameworks required.</p>
 
+<style>
+  .highlight, pre {
+    background-color: #0F172A !important; /* Slate Dark */
+    color: #F8FAFC !important;            /* Off-White Text */
+    padding: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: 'Fira Code', Consolas, Monaco, monospace;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .highlight .c, .highlight .c1 {
+    color: #64748B !important; /* Muted slate comment color */
+    font-style: italic;
+  }
+</style>
+
 <h3>Recursive XML Sitemap Status Check (Python)</h3>
 
-```python
+{% highlight python %}
 import xml.etree.ElementTree as ET
 import requests
 
@@ -72,3 +91,4 @@ def fetch_sitemap_urls(sitemap_url, seen=None):
 
     locs = root.findall(".//sm:url/sm:loc", ns) if ns else root.findall(".//url/loc")
     return [loc.text.strip() for loc in locs if loc.text]
+{% endhighlight %}
