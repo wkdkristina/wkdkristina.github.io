@@ -50,7 +50,7 @@ style="width: 100%; height: auto; display: block; border-radius: 4px;">
 * **Technical Resolution**
 I standardized the element layering and viewport logic via CSS to ensure the CTA remains prominent and accessible regardless of keyboard state.
 
-```
+{% highlight css %}
 /* Fixing the Mobile Z-Index & Header Conflict */
 
 .sticky-header {
@@ -68,7 +68,7 @@ I standardized the element layering and viewport logic via CSS to ensure the CTA
         position: static; /* Removes stickiness when keyboard is active to save screen space */
     }
 }
-```
+{% endhighlight %}
 
 * **Economic Validation**
 Post-resolution data confirmed an immediate 22% lift in lead volume, effectively salvaging $132k in annual recurring revenue (ARR) with zero additional marketing spend.

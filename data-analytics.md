@@ -56,7 +56,7 @@ title: Data
 
 <h3>Python Content Decay Analysis (Pandas)</h3>
 
-```
+{% highlight python %}
 import pandas as pd
 
 # Load Google Search Console data (Comparison Period)
@@ -70,7 +70,7 @@ decay_alert = df[(df['Traffic_Change'] < -20) & (df['Impressions'] > 500)]
 
 print(f"🚨 Found {len(decay_alert)} pages requiring urgent content refresh.")
 print(decay_alert[['Page', 'Traffic_Change']].head())
-```
+{% endhighlight %}
 
 <h2>Data Analytics Case Studies</h2>
 <p><a href="case-studies/data-analytics/leak-detection.html">The Leak Detection</a></p>

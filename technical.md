@@ -50,7 +50,7 @@ title: Technical
 
 <h3>Automated Redirect Validator</h3>
 
-```
+{% highlight python %}
 import requests
 
 def validate_migration(redirect_map):
@@ -61,15 +61,15 @@ def validate_migration(redirect_map):
             print(f"{status} | Path: {old} -> {r.url}")
         except Exception as e:
             print(f"⚠️ Error on {new}: {e}")
-```
+{% endhighlight %}
 
 
 <h3>Example Mapping</h3>
 
-```
+{% highlight python %}
 migration_data = {"https://old.com/blog": "https://new.com/blog/hub"}
 validate_migration(migration_data)
-```
+{% endhighlight %}
 
 <h2>Technical Case Studies</h2>
 <p><a href="case-studies/technical/crawl-budget.html">Crawl Budget & Indexation Recovery</a></p>

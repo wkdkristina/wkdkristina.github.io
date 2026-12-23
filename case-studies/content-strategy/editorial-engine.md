@@ -30,7 +30,7 @@ Rather than manual research, I engineered a system to target semantic entities (
 * **Technical QA & Infrastructure**
 Every page is injected with custom JSON-LD service schema and optimized for Core Web Vitals. This ensures the page is machine-readable and high-performance the second it goes live.
 
-```
+{% highlight html %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,7 +41,7 @@ Every page is injected with custom JSON-LD service schema and optimized for Core
   "publisher": {"@id": "https://site.com/#corp"}
 }
 </script>
-```
+{% endhighlight %}
 
 * **Engineered vs. Legacy Output**
 By moving from a reactive, "patchy" process to an engineered workflow, we didn't just write more—we wrote better. Every article reached the index faster and ranked higher because the technical integrity was "baked in."

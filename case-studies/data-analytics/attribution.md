@@ -65,7 +65,7 @@ Using SQL to join touchpoints, I compared the traditional "Last Click" revenue a
 * **Assisted/Last Click Ratio**
 I calculated the "Assisted Ratio" for every channel. A ratio of 2.58 for Organic Search confirmed that for every 1 direct conversion, it assisted 2.5 others—proving it was the "engine" of the site.
 
-```
+{% highlight sql %}
 /* SQL: Calculating Assisted Conversion Ratios */
 SELECT 
     channel_grouping,
@@ -75,7 +75,7 @@ SELECT
 FROM `analytics_data.attribution_summary`
 WHERE conversions > 0
 ORDER BY assisted_ratio DESC;
-```
+{% endhighlight %}
 
 * **Strategic Re-Alignment**
 Based on these insights, I transitioned the SEO strategy from a "defensive" posture to an "expansion" model, focusing on the informational topics that drove the highest assisted ROI.

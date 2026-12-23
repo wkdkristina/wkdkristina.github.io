@@ -43,7 +43,7 @@ I began by scraping the legacy subdomains to categorize 2,400+ URLs by traffic v
 * **Automated Status Validation**
 I developed a custom Python script using the ```requests``` library to simulate crawler behavior and verify that every legacy link triggered a clean 301 → 200 response sequence.
 
-```
+{% highlight python %}
 import requests
 
 # The list of legacy URLs to verify
@@ -70,7 +70,7 @@ for url in urls:
 
     except Exception as e:
         print(f" {url} | Connection Error: {e}")
-```
+{% endhighlight %}
 
 * **Latency & Chain Mitigation**
 By auditing the server-side execution, I eliminated multi-hop redirect chains, ensuring link equity passed to the new destination in a single, millisecond-fast jump.

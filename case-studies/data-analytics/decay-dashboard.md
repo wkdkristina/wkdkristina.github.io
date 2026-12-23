@@ -28,7 +28,7 @@ Standard SEO tools often truncate historical data or make year-over-year URL-lev
 * **The Decay Query**
 I developed a custom SQL workflow to calculate the percentage change in clicks over a 90-day rolling window, filtering for pages that still had high impressions but failing engagement.
 
-```
+{% highlight sql %}
 /* SQL: Identifying Content Decay */
 SELECT 
     page_url,
@@ -40,7 +40,7 @@ WHERE clicks_last_90_days < clicks_previous_90_days
   AND clicks_previous_90_days > 100
 ORDER BY pct_change ASC
 LIMIT 10;
-```
+{% endhighlight %}
 
 * **Priority Action Mapping**
 Rather than a generic list, the data was categorized by "Trend Severity." This allowed the editorial team to focus on "Critical" updates (rank 7 was rank 2) where the ROI of a refresh was highest.

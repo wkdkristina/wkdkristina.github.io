@@ -29,7 +29,7 @@ I began by performing a semantic audit to identify the "Primary Entities" (Organ
 * **Master JSON-LD Architecture**
 I engineered a nested "Graph" script that explicitly connected the B2B Service to the parent Organization, using ```@id``` references to eliminate ambiguity for search crawlers.
 
-```
+{% highlight json %}
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -51,7 +51,7 @@ I engineered a nested "Graph" script that explicitly connected the B2B Service t
     }
   ]
 }
-```
+{% endhighlight %}
 
 * **Hybrid Microdata Strategy**
 To support legacy environment constraints, I deployed a secondary layer of inline Microdata, ensuring that critical data points like ```aggregateRating``` were surfaced even if the main script was deferred.
