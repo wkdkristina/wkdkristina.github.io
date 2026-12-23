@@ -2,7 +2,19 @@
 layout: default
 title: Case Study - The Leak Detection
 ---
-# Case Study: The Leak Detection
+<div style="margin-bottom: 30px;">
+  <a href="/data-analytics.html" style="text-decoration: none; color: #2563EB; font-weight: 500; display: inline-flex; align-items: center; gap: 5px;">
+    ← Back to Data Analytics
+  </a>
+</div>
+
+<header style="border-bottom: 1px solid #E2E8F0; padding-bottom: 25px; margin-bottom: 35px;">
+  <span style="color: #64748B; font-family: monospace; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">Data Analytics // Case Study</span>
+  <h1 style="font-size: 2.25rem; color: #0F172A; margin-top: 5px; margin-bottom: 10px; font-weight: 700;">
+    The Leak Detection
+  </h1>
+</header>
+
 ## The Challenge
 A B2B landing page was receiving high quality organic traffic, but the “Free Trial” sign-up rate was stagnating at 0.5%. The marketing team suspected the copy was the issue, but the data suggested a deeper technical friction point.
 

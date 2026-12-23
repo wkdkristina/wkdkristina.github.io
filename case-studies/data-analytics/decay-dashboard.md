@@ -2,7 +2,19 @@
 layout: default
 title: Case Study - SQL Powered Content Decay Dashboard
 ---
-# Case Study: SQL Powered Content Decay Dashboard
+<div style="margin-bottom: 30px;">
+  <a href="/data-analytics.html" style="text-decoration: none; color: #2563EB; font-weight: 500; display: inline-flex; align-items: center; gap: 5px;">
+    ← Back to Data Analytics
+  </a>
+</div>
+
+<header style="border-bottom: 1px solid #E2E8F0; padding-bottom: 25px; margin-bottom: 35px;">
+  <span style="color: #64748B; font-family: monospace; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">Data Analytics // Case Study</span>
+  <h1 style="font-size: 2.25rem; color: #0F172A; margin-top: 5px; margin-bottom: 10px; font-weight: 700;">
+    SQL Powered Content Decay Dashboard
+  </h1>
+</header>
+
 ## The Challenge
 A large scale blog with 500+ articles was losing 10% of its total traffic month-over-month, but the team couldn’t identify which specific posts were failing until it was too late.
 
