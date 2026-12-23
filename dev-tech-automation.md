@@ -38,7 +38,7 @@ title: Dev/Technical Automation
 <h2>Automation Deep-Dives</h2>
 
 <p><b>Automated Technical Auditing</b></p>
-<p>Enterprise crawlers are great, but sometimes you don't need to spin up a heavy desktop crawl just to answer one urgent question. I build targeted Python utilities; like recursive XML sitemap checkers and bulk meta tag auditors—that run in minutes, catch broken links or redirect chains early, and drop clean, spreadsheet-ready CSVs straight into the team's workflow.</p>
+<p>Enterprise crawlers are great, but sometimes you don't need to spin up a heavy desktop crawl just to answer one urgent question. I build targeted Python utilities—like recursive XML sitemap checkers and bulk meta tag auditors—that run in minutes, catch broken links or redirect chains early, and drop clean, spreadsheet-ready CSVs straight into the team's workflow.</p>
 
 <p><b>Repeatable Data Pipelines</b></p>
 <p>Manual copy-pasting between Search Console, analytics exports, and spreadsheets is where errors creep in. I automate data ingestion and transformation using Python and API connectors so reporting stays consistent, timestamped, and ready for visualization without weekly manual cleanup.</p>
@@ -51,8 +51,8 @@ title: Dev/Technical Automation
 
 <style>
   .highlight, pre {
-    background-color: #0F172A !important; /* Slate Dark */
-    color: #F8FAFC !important;            /* Off-White Text */
+    background-color: #0F172A !important; 
+    color: #F8FAFC !important;            
     padding: 20px;
     border-radius: 8px;
     overflow-x: auto;
@@ -63,7 +63,7 @@ title: Dev/Technical Automation
   }
 
   .highlight .c, .highlight .c1 {
-    color: #64748B !important; /* Muted slate comment color */
+    color: #64748B !important; 
     font-style: italic;
   }
 </style>
@@ -74,21 +74,27 @@ title: Dev/Technical Automation
 import xml.etree.ElementTree as ET
 import requests
 
+# Track visited sitemaps to guard against circular/self-referencing loops
 def fetch_sitemap_urls(sitemap_url, seen=None):
     seen = seen or set()
     if sitemap_url in seen:
         return []
     seen.add(sitemap_url)
 
+    # Fetch raw XML with a hard timeout so stalled hosts don't hang the run
     resp = requests.get(sitemap_url, timeout=10)
     resp.raise_for_status()
     root = ET.fromstring(resp.content)
+
+    # Extract XML namespace dynamically for CMS/plugin variations
     ns = {"sm": root.tag.split("}")[0].strip("{")} if "}" in root.tag else {}
 
+    # Recurse into child sitemaps if this is a sitemap index
     if root.tag.endswith("sitemapindex"):
         locs = root.findall(".//sm:sitemap/sm:loc", ns) if ns else root.findall(".//sitemap/loc")
         return [u for loc in locs if loc.text for u in fetch_sitemap_urls(loc.text.strip(), seen)]
 
+    # Otherwise extract leaf <url><loc> entries
     locs = root.findall(".//sm:url/sm:loc", ns) if ns else root.findall(".//url/loc")
     return [loc.text.strip() for loc in locs if loc.text]
 {% endhighlight %}

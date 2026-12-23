@@ -60,7 +60,8 @@ import logging
 from datetime import datetime
 
 # Initialize diagnostic exception logging
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - 
+    %(message)s')
 
 # Define the Master Expected Schema
 EXPECTED_SCHEMA = {
