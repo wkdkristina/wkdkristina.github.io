@@ -32,7 +32,8 @@ Select a specialization below to see my methodology, tools, and results:
     *GA4 Attribution, Python/Pandas automation, and KPI Dashboards.*
 * [**Content & Growth Strategy**](content-strategy.md)  
     *Topical Authority, AI-Driven Discovery (GeO), and Lead Generation.*
-
+* [**Dev & Automation**](dev-tech-automation.md)  
+    *Python auditing scripts, XML sitemap & redirect checks, and repeatable data pipelines.*
 --- 
 
 <div style="text-align: center; margin: 30px 0;">
